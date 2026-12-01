@@ -48,15 +48,15 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,609 ⭐️s
 2. [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config/), 1,981 ⭐️s
-3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,805 ⭐️s
-4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,233 ⭐️s
+3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,807 ⭐️s
+4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,234 ⭐️s
 5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 890 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 529 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 493 ⭐️s
 8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 482 ⭐️s
-9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 411 ⭐️s
+9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 414 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 410 ⭐️s
-11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 384 ⭐️s
+11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 385 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
 13. [topocm/topocm_content](https://github.com/topocm/topocm_content/), 335 ⭐️s
 14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 318 ⭐️s
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 411</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 414</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 241</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -96,7 +96,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <ul>
 <li><a href="https://github.com/basnijholt/adaptive-lighting"><strong>adaptive-lighting</strong></a> <code>★ 3.6k</code><br><sub>Home Assistant integration keeping your lights in sync with the sun.</sub></li>
 <li><a href="https://github.com/basnijholt/home-assistant-config"><strong>home-assistant-config</strong></a> <code>★ 2.0k</code><br><sub>100+ documented Home Assistant automations.</sub></li>
-<li><a href="https://github.com/basnijholt/home-assistant-streamdeck-yaml"><strong>home-assistant-streamdeck-yaml</strong></a> <code>★ 384</code><br><sub>Control Home Assistant from a Stream Deck via YAML.</sub></li>
+<li><a href="https://github.com/basnijholt/home-assistant-streamdeck-yaml"><strong>home-assistant-streamdeck-yaml</strong></a> <code>★ 385</code><br><sub>Control Home Assistant from a Stream Deck via YAML.</sub></li>
 </ul>
 <sub>Also built and contributed to <a href="https://github.com/python-kasa/python-kasa">python-kasa</a>, <a href="https://github.com/basnijholt/aiokef">aiokef</a>, and <a href="https://github.com/basnijholt/miflora">miflora</a>.</sub>
 </td>
@@ -137,4 +137,4 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ---
 
-<sub>Last updated 2026-11-29 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-01 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
