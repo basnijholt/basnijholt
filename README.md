@@ -48,14 +48,14 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,611 ⭐️s
 2. [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config/), 1,981 ⭐️s
-3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,808 ⭐️s
-4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,233 ⭐️s
-5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 890 ⭐️s
+3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,811 ⭐️s
+4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,232 ⭐️s
+5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 891 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 529 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 493 ⭐️s
-8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 482 ⭐️s
-9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 418 ⭐️s
-10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 410 ⭐️s
+8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 481 ⭐️s
+9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 421 ⭐️s
+10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 409 ⭐️s
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 385 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
 13. [topocm/topocm_content](https://github.com/topocm/topocm_content/), 335 ⭐️s
@@ -63,7 +63,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 273 ⭐️s
 16. [basnijholt/agent-cli](https://github.com/basnijholt/agent-cli/), 241 ⭐️s
 17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 166 ⭐️s
-18. [basnijholt/markdown-code-runner](https://github.com/basnijholt/markdown-code-runner/), 137 ⭐️s
+18. [basnijholt/markdown-code-runner](https://github.com/basnijholt/markdown-code-runner/), 136 ⭐️s
 19. [kwant-project/kwant](https://github.com/kwant-project/kwant/), 113 ⭐️s
 20. [basnijholt/home-assistant-streamdeck-yaml-addon](https://github.com/basnijholt/home-assistant-streamdeck-yaml-addon/), 111 ⭐️s
 
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 418</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 421</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 241</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -84,8 +84,8 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <strong>Scientific Python</strong>
 <ul>
 <li><a href="https://github.com/python-adaptive/adaptive"><strong>python-adaptive/adaptive</strong></a> <code>★ 1.2k</code><br><sub>Parallel active learning of mathematical functions.</sub></li>
-<li><a href="https://github.com/pipefunc/pipefunc"><strong>pipefunc/pipefunc</strong></a> <code>★ 482</code><br><sub>Lightweight pure-Python DAG pipelines for scientific &amp; HPC workflows.</sub></li>
-<li><a href="https://github.com/conda-incubator/unidep"><strong>conda-incubator/unidep</strong></a> <code>★ 243</code><br><sub>Unified pip + conda dependency management in one command.</sub></li>
+<li><a href="https://github.com/pipefunc/pipefunc"><strong>pipefunc/pipefunc</strong></a> <code>★ 481</code><br><sub>Lightweight pure-Python DAG pipelines for scientific &amp; HPC workflows.</sub></li>
+<li><a href="https://github.com/conda-incubator/unidep"><strong>conda-incubator/unidep</strong></a> <code>★ 242</code><br><sub>Unified pip + conda dependency management in one command.</sub></li>
 <li><a href="https://github.com/basnijholt/adaptive-scheduler"><strong>adaptive-scheduler</strong></a> <code>★ 32</code><br><sub>Massively parallel execution (&gt;10k-100k cores) on HPC clusters.</sub></li>
 </ul>
 </td>
@@ -105,10 +105,10 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <ul>
 <li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 318</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
 <li><a href="https://github.com/basnijholt/tuitorial"><strong>tuitorial</strong></a> <code>★ 529</code><br><sub>Interactive terminal code tutorials &amp; presentations.</sub></li>
-<li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 410</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
+<li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 409</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
 <li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 273</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
 <li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 166</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
-<li><a href="https://github.com/basnijholt/markdown-code-runner"><strong>markdown-code-runner</strong></a> <code>★ 137</code><br><sub>Execute code blocks in-place to keep Markdown in sync.</sub></li>
+<li><a href="https://github.com/basnijholt/markdown-code-runner"><strong>markdown-code-runner</strong></a> <code>★ 136</code><br><sub>Execute code blocks in-place to keep Markdown in sync.</sub></li>
 </ul>
 </td>
 </tr>
@@ -137,4 +137,4 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ---
 
-<sub>Last updated 2026-12-02 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-03 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
