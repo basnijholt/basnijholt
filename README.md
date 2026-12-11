@@ -46,15 +46,15 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <details>
 <summary>Top 20 repositories by stars</summary>
 
-1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,622 ⭐️s
+1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,626 ⭐️s
 2. [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config/), 1,981 ⭐️s
-3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,817 ⭐️s
+3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,818 ⭐️s
 4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,232 ⭐️s
-5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 893 ⭐️s
+5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 894 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 529 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 494 ⭐️s
-8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 483 ⭐️s
-9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 428 ⭐️s
+8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 484 ⭐️s
+9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 429 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 409 ⭐️s
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 385 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 428</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 429</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 242</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -84,7 +84,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <strong>Scientific Python</strong>
 <ul>
 <li><a href="https://github.com/python-adaptive/adaptive"><strong>python-adaptive/adaptive</strong></a> <code>★ 1.2k</code><br><sub>Parallel active learning of mathematical functions.</sub></li>
-<li><a href="https://github.com/pipefunc/pipefunc"><strong>pipefunc/pipefunc</strong></a> <code>★ 483</code><br><sub>Lightweight pure-Python DAG pipelines for scientific &amp; HPC workflows.</sub></li>
+<li><a href="https://github.com/pipefunc/pipefunc"><strong>pipefunc/pipefunc</strong></a> <code>★ 484</code><br><sub>Lightweight pure-Python DAG pipelines for scientific &amp; HPC workflows.</sub></li>
 <li><a href="https://github.com/conda-incubator/unidep"><strong>conda-incubator/unidep</strong></a> <code>★ 242</code><br><sub>Unified pip + conda dependency management in one command.</sub></li>
 <li><a href="https://github.com/basnijholt/adaptive-scheduler"><strong>adaptive-scheduler</strong></a> <code>★ 32</code><br><sub>Massively parallel execution (&gt;10k-100k cores) on HPC clusters.</sub></li>
 </ul>
@@ -116,6 +116,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ## Latest Blog Posts
 
+- `2026-12-09` · [Nix + AI: A heavenly match 😇](https://www.nijho.lt/post/nix-and-ai/)
 - `2026-12-07` · [Making automatic skill learning actually useful 🧹](https://www.nijho.lt/post/automatic-skill-learning/)
 - `2026-12-07` · [Solving my unsolved problems](https://www.nijho.lt/post/solving-my-unsolved-problems/)
 - `2026-12-04` · [Gaming on Linux: hardmode with NixOS 🎮](https://www.nijho.lt/post/gaming-on-nixos/)
@@ -130,11 +131,10 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 - `2026-09-30` · [Slowly, then all at once: AI agents that know how a company works](https://www.nijho.lt/post/mindroom-at-ionq/)
 - `2026-09-28` · [Friend-to-friend ZFS backups, version two](https://www.nijho.lt/post/zfs-tenant/)
 - `2026-09-28` · [My declarative multi-machine homelab, explained](https://www.nijho.lt/post/homelab-explained/)
-- `2026-09-23` · [Exploring the Jev hype in MindRoom](https://www.nijho.lt/post/jev-mindroom/)
 
 
-<sub>All 50 posts at <a href="https://www.nijho.lt/post/">nijho.lt/post</a> · Updated automatically from <a href="https://www.nijho.lt/post/index.xml">RSS</a>.</sub>
+<sub>All 51 posts at <a href="https://www.nijho.lt/post/">nijho.lt/post</a> · Updated automatically from <a href="https://www.nijho.lt/post/index.xml">RSS</a>.</sub>
 
 ---
 
-<sub>Last updated 2026-12-10 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-11 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
