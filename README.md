@@ -54,13 +54,13 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 530 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 494 ⭐️s
 8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 483 ⭐️s
-9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 440 ⭐️s
+9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 442 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 409 ⭐️s
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 385 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
 13. [topocm/topocm_content](https://github.com/topocm/topocm_content/), 336 ⭐️s
 14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 319 ⭐️s
-15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 277 ⭐️s
+15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 278 ⭐️s
 16. [basnijholt/agent-cli](https://github.com/basnijholt/agent-cli/), 242 ⭐️s
 17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 174 ⭐️s
 18. [basnijholt/markdown-code-runner](https://github.com/basnijholt/markdown-code-runner/), 136 ⭐️s
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 440</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 442</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 242</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -106,7 +106,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 319</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
 <li><a href="https://github.com/basnijholt/tuitorial"><strong>tuitorial</strong></a> <code>★ 530</code><br><sub>Interactive terminal code tutorials &amp; presentations.</sub></li>
 <li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 409</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
-<li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 277</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
+<li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 278</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
 <li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 174</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
 <li><a href="https://github.com/basnijholt/markdown-code-runner"><strong>markdown-code-runner</strong></a> <code>★ 136</code><br><sub>Execute code blocks in-place to keep Markdown in sync.</sub></li>
 </ul>
