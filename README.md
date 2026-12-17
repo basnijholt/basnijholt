@@ -52,7 +52,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,232 ⭐️s
 5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 894 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 530 ⭐️s
-7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 494 ⭐️s
+7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 493 ⭐️s
 8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 483 ⭐️s
 9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 442 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 409 ⭐️s
@@ -62,9 +62,9 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 319 ⭐️s
 15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 278 ⭐️s
 16. [basnijholt/agent-cli](https://github.com/basnijholt/agent-cli/), 242 ⭐️s
-17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 174 ⭐️s
+17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 172 ⭐️s
 18. [basnijholt/markdown-code-runner](https://github.com/basnijholt/markdown-code-runner/), 136 ⭐️s
-19. [kwant-project/kwant](https://github.com/kwant-project/kwant/), 113 ⭐️s
+19. [kwant-project/kwant](https://github.com/kwant-project/kwant/), 114 ⭐️s
 20. [basnijholt/home-assistant-streamdeck-yaml-addon](https://github.com/basnijholt/home-assistant-streamdeck-yaml-addon/), 111 ⭐️s
 
 </details>
@@ -107,7 +107,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <li><a href="https://github.com/basnijholt/tuitorial"><strong>tuitorial</strong></a> <code>★ 530</code><br><sub>Interactive terminal code tutorials &amp; presentations.</sub></li>
 <li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 409</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
 <li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 278</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
-<li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 174</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
+<li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 172</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
 <li><a href="https://github.com/basnijholt/markdown-code-runner"><strong>markdown-code-runner</strong></a> <code>★ 136</code><br><sub>Execute code blocks in-place to keep Markdown in sync.</sub></li>
 </ul>
 </td>
@@ -137,4 +137,4 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ---
 
-<sub>Last updated 2026-12-16 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-17 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
