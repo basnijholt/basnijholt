@@ -136,7 +136,7 @@ def _adaptive_mesh_svg(
 
   <text x="34" y="42" fill="{p.accent}" font-size="11" font-weight="700" letter-spacing="1" font-family="{MONO}">BAS NIJHOLT · SEATTLE, WA</text>
   <text x="34" y="84" fill="{p.fg}" font-size="34" font-weight="700" letter-spacing="-0.8" font-family="{SANS}">Physicist turned builder.</text>
-  <text x="34" y="114" fill="{p.muted}" font-size="15" font-family="{SANS}">Co-founder at a stealth AI company, working on MindRoom.</text>
+  <text x="34" y="114" fill="{p.muted}" font-size="15" font-family="{SANS}">Co-founder at All Purpose, working on MindRoom.</text>
   <text x="34" y="136" fill="{p.muted}" font-size="14" font-family="{SANS}">Previously IonQ · Microsoft Quantum · TU Delft PhD</text>
 
   <g font-family="{MONO}" font-size="11.5">
@@ -177,7 +177,7 @@ def _bas_nix_svg(
     <text x="52" y="64" fill="{p.fg}">{{ <tspan fill="{p.cmt}"># Dutch physicist turned builder, living near Seattle</tspan></text>
 
     <text x="26" y="88" fill="{p.muted}">2</text>
-    <text x="68" y="88"><tspan fill="{p.attr}">now</tspan><tspan fill="{p.fg}">       = </tspan><tspan fill="{p.str_col}">"co-founder @ stealth AI (building MindRoom)"</tspan><tspan fill="{p.fg}">;</tspan></text>
+    <text x="68" y="88"><tspan fill="{p.attr}">now</tspan><tspan fill="{p.fg}">       = </tspan><tspan fill="{p.str_col}">"co-founder @ All Purpose (building MindRoom)"</tspan><tspan fill="{p.fg}">;</tspan></text>
 
     <text x="26" y="112" fill="{p.muted}">3</text>
     <text x="68" y="112"><tspan fill="{p.attr}">before</tspan><tspan fill="{p.fg}">    = [ </tspan><tspan fill="{p.str_col}">"IonQ"</tspan><tspan fill="{p.fg}"> </tspan><tspan fill="{p.str_col}">"Microsoft Quantum"</tspan><tspan fill="{p.fg}"> </tspan><tspan fill="{p.str_col}">"TU Delft (PhD)"</tspan><tspan fill="{p.fg}"> ];</tspan></text>
