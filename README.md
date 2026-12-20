@@ -54,7 +54,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 530 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 493 ⭐️s
 8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 483 ⭐️s
-9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 444 ⭐️s
+9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 446 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 409 ⭐️s
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 385 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 444</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 446</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 242</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -137,4 +137,4 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ---
 
-<sub>Last updated 2026-12-19 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-20 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
