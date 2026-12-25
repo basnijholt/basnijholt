@@ -46,11 +46,11 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <details>
 <summary>Top 20 repositories by stars</summary>
 
-1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,644 ⭐️s
+1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,645 ⭐️s
 2. [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config/), 1,981 ⭐️s
 3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,827 ⭐️s
 4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,233 ⭐️s
-5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 895 ⭐️s
+5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 896 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 529 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 493 ⭐️s
 8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 483 ⭐️s
@@ -59,7 +59,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 386 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
 13. [topocm/topocm_content](https://github.com/topocm/topocm_content/), 336 ⭐️s
-14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 319 ⭐️s
+14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 320 ⭐️s
 15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 280 ⭐️s
 16. [basnijholt/agent-cli](https://github.com/basnijholt/agent-cli/), 242 ⭐️s
 17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 174 ⭐️s
@@ -103,7 +103,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>Homelab &amp; Dev Tools</strong>
 <ul>
-<li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 319</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
+<li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 320</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
 <li><a href="https://github.com/basnijholt/tuitorial"><strong>tuitorial</strong></a> <code>★ 529</code><br><sub>Interactive terminal code tutorials &amp; presentations.</sub></li>
 <li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 409</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
 <li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 280</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
@@ -137,4 +137,4 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ---
 
-<sub>Last updated 2026-12-24 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-25 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
