@@ -46,23 +46,23 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <details>
 <summary>Top 20 repositories by stars</summary>
 
-1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,648 ⭐️s
+1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,650 ⭐️s
 2. [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config/), 1,981 ⭐️s
-3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,831 ⭐️s
+3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,832 ⭐️s
 4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,233 ⭐️s
 5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 897 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 529 ⭐️s
 7. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 494 ⭐️s
 8. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 484 ⭐️s
-9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 465 ⭐️s
+9. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 469 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 408 ⭐️s
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 386 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
 13. [topocm/topocm_content](https://github.com/topocm/topocm_content/), 336 ⭐️s
-14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 320 ⭐️s
+14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 321 ⭐️s
 15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 280 ⭐️s
 16. [basnijholt/agent-cli](https://github.com/basnijholt/agent-cli/), 242 ⭐️s
-17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 175 ⭐️s
+17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 174 ⭐️s
 18. [basnijholt/markdown-code-runner](https://github.com/basnijholt/markdown-code-runner/), 136 ⭐️s
 19. [kwant-project/kwant](https://github.com/kwant-project/kwant/), 114 ⭐️s
 20. [basnijholt/home-assistant-streamdeck-yaml-addon](https://github.com/basnijholt/home-assistant-streamdeck-yaml-addon/), 112 ⭐️s
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 465</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 469</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 242</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -103,11 +103,11 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>Homelab &amp; Dev Tools</strong>
 <ul>
-<li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 320</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
+<li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 321</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
 <li><a href="https://github.com/basnijholt/tuitorial"><strong>tuitorial</strong></a> <code>★ 529</code><br><sub>Interactive terminal code tutorials &amp; presentations.</sub></li>
 <li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 408</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
 <li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 280</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
-<li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 175</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
+<li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 174</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
 <li><a href="https://github.com/basnijholt/markdown-code-runner"><strong>markdown-code-runner</strong></a> <code>★ 136</code><br><sub>Execute code blocks in-place to keep Markdown in sync.</sub></li>
 </ul>
 </td>
@@ -116,6 +116,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ## Latest Blog Posts
 
+- `2026-12-28` · [Dark magic with Matrix 🪄](https://www.nijho.lt/post/dark-magic-with-matrix/)
 - `2026-12-25` · [I have 10 computers at home and I'm still short on compute](https://www.nijho.lt/post/home-compute/)
 - `2026-12-09` · [Nix + AI: A heavenly match 😇](https://www.nijho.lt/post/nix-and-ai/)
 - `2026-12-07` · [Making automatic skill learning actually useful 🧹](https://www.nijho.lt/post/automatic-skill-learning/)
@@ -130,11 +131,10 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 - `2026-10-08` · [How to start with AI](https://www.nijho.lt/post/how-to-start-with-ai/)
 - `2026-10-02` · [Self-hosting AI does not save money, and I do it anyway](https://www.nijho.lt/post/self-hosting-ai-is-not-cheaper/)
 - `2026-09-30` · [Slowly, then all at once: AI agents that know how a company works](https://www.nijho.lt/post/mindroom-at-ionq/)
-- `2026-09-28` · [Friend-to-friend ZFS backups, version two](https://www.nijho.lt/post/zfs-tenant/)
 
 
-<sub>All 52 posts at <a href="https://www.nijho.lt/post/">nijho.lt/post</a> · Updated automatically from <a href="https://www.nijho.lt/post/index.xml">RSS</a>.</sub>
+<sub>All 53 posts at <a href="https://www.nijho.lt/post/">nijho.lt/post</a> · Updated automatically from <a href="https://www.nijho.lt/post/index.xml">RSS</a>.</sub>
 
 ---
 
-<sub>Last updated 2026-12-28 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2026-12-29 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
