@@ -46,23 +46,23 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <details>
 <summary>Top 20 repositories by stars</summary>
 
-1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,654 ⭐️s
+1. [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting/), 3,659 ⭐️s
 2. [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config/), 1,981 ⭐️s
 3. [python-kasa/python-kasa](https://github.com/python-kasa/python-kasa/), 1,834 ⭐️s
 4. [python-adaptive/adaptive](https://github.com/python-adaptive/adaptive/), 1,232 ⭐️s
 5. [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes/), 898 ⭐️s
 6. [basnijholt/tuitorial](https://github.com/basnijholt/tuitorial/), 530 ⭐️s
-7. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 516 ⭐️s
+7. [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom/), 522 ⭐️s
 8. [basnijholt/lovelace-ios-dark-mode-theme](https://github.com/basnijholt/lovelace-ios-dark-mode-theme/), 494 ⭐️s
-9. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 485 ⭐️s
+9. [pipefunc/pipefunc](https://github.com/pipefunc/pipefunc/), 486 ⭐️s
 10. [basnijholt/rsync-time-machine.py](https://github.com/basnijholt/rsync-time-machine.py/), 409 ⭐️s
 11. [basnijholt/home-assistant-streamdeck-yaml](https://github.com/basnijholt/home-assistant-streamdeck-yaml/), 386 ⭐️s
 12. [basnijholt/miflora](https://github.com/basnijholt/miflora/), 373 ⭐️s
 13. [topocm/topocm_content](https://github.com/topocm/topocm_content/), 336 ⭐️s
-14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 322 ⭐️s
+14. [basnijholt/compose-farm](https://github.com/basnijholt/compose-farm/), 323 ⭐️s
 15. [basnijholt/dotbins](https://github.com/basnijholt/dotbins/), 280 ⭐️s
 16. [basnijholt/agent-cli](https://github.com/basnijholt/agent-cli/), 242 ⭐️s
-17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 175 ⭐️s
+17. [basnijholt/dotfiles](https://github.com/basnijholt/dotfiles/), 176 ⭐️s
 18. [basnijholt/markdown-code-runner](https://github.com/basnijholt/markdown-code-runner/), 137 ⭐️s
 19. [kwant-project/kwant](https://github.com/kwant-project/kwant/), 114 ⭐️s
 20. [basnijholt/home-assistant-streamdeck-yaml-addon](https://github.com/basnijholt/home-assistant-streamdeck-yaml-addon/), 113 ⭐️s
@@ -76,7 +76,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>AI &amp; Agents</strong>
 <ul>
-<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 516</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
+<li><a href="https://github.com/mindroom-ai/mindroom"><strong>mindroom-ai/mindroom</strong></a> <code>★ 522</code><br><sub>AI agents that live in Matrix rooms and know your work. Open source, any model.</sub></li>
 <li><a href="https://github.com/basnijholt/agent-cli"><strong>agent-cli</strong></a> <code>★ 242</code><br><sub>Local voice dictation, TTS/STT servers, coding worktrees, and macOS app.</sub></li>
 </ul>
 </td>
@@ -84,8 +84,8 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <strong>Scientific Python</strong>
 <ul>
 <li><a href="https://github.com/python-adaptive/adaptive"><strong>python-adaptive/adaptive</strong></a> <code>★ 1.2k</code><br><sub>Parallel active learning of mathematical functions.</sub></li>
-<li><a href="https://github.com/pipefunc/pipefunc"><strong>pipefunc/pipefunc</strong></a> <code>★ 485</code><br><sub>Lightweight pure-Python DAG pipelines for scientific &amp; HPC workflows.</sub></li>
-<li><a href="https://github.com/conda-incubator/unidep"><strong>conda-incubator/unidep</strong></a> <code>★ 243</code><br><sub>Unified pip + conda dependency management in one command.</sub></li>
+<li><a href="https://github.com/pipefunc/pipefunc"><strong>pipefunc/pipefunc</strong></a> <code>★ 486</code><br><sub>Lightweight pure-Python DAG pipelines for scientific &amp; HPC workflows.</sub></li>
+<li><a href="https://github.com/conda-incubator/unidep"><strong>conda-incubator/unidep</strong></a> <code>★ 242</code><br><sub>Unified pip + conda dependency management in one command.</sub></li>
 <li><a href="https://github.com/basnijholt/adaptive-scheduler"><strong>adaptive-scheduler</strong></a> <code>★ 32</code><br><sub>Massively parallel execution (&gt;10k-100k cores) on HPC clusters.</sub></li>
 </ul>
 </td>
@@ -103,11 +103,11 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 <td width="50%" valign="top">
 <strong>Homelab &amp; Dev Tools</strong>
 <ul>
-<li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 322</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
+<li><a href="https://github.com/basnijholt/compose-farm"><strong>compose-farm</strong></a> <code>★ 323</code><br><sub>Multi-host Docker Compose over SSH. No agents, no Kubernetes.</sub></li>
 <li><a href="https://github.com/basnijholt/tuitorial"><strong>tuitorial</strong></a> <code>★ 530</code><br><sub>Interactive terminal code tutorials &amp; presentations.</sub></li>
 <li><a href="https://github.com/basnijholt/rsync-time-machine.py"><strong>rsync-time-machine.py</strong></a> <code>★ 409</code><br><sub>Minimalist Time Machine-style backups with rsync.</sub></li>
 <li><a href="https://github.com/basnijholt/dotbins"><strong>dotbins</strong></a> <code>★ 280</code><br><sub>Version-controlled CLI binaries across OSes &amp; architectures.</sub></li>
-<li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 175</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
+<li><a href="https://github.com/basnijholt/dotfiles"><strong>dotfiles</strong></a> <code>★ 176</code><br><sub>NixOS, nix-darwin, and zsh powering &gt;15 machines.</sub></li>
 <li><a href="https://github.com/basnijholt/markdown-code-runner"><strong>markdown-code-runner</strong></a> <code>★ 137</code><br><sub>Execute code blocks in-place to keep Markdown in sync.</sub></li>
 </ul>
 </td>
@@ -116,6 +116,7 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 
 ## Latest Blog Posts
 
+- `2026-12-31` · [Deleting your diffs means nothing if they keep everything else 🗄️](https://www.nijho.lt/post/they-already-have-your-prompts/)
 - `2026-12-29` · [Descartes on Solo Vibing a Massive Project](https://www.nijho.lt/post/descartes-on-solo-vibing/)
 - `2026-12-28` · [Dark magic with Matrix 🪄](https://www.nijho.lt/post/dark-magic-with-matrix/)
 - `2026-12-25` · [I have 10 computers at home and I'm still short on compute](https://www.nijho.lt/post/home-compute/)
@@ -130,11 +131,10 @@ I started out doing a [PhD in computational quantum mechanics](https://github.co
 - `2026-10-18` · [Why Docker isn't an AI-safe sandbox anymore, and how I fixed it in MindRoom 🔒](https://www.nijho.lt/post/kernels-containers-vms/)
 - `2026-10-11` · [Giving models the tools they were trained with can make them worse](https://www.nijho.lt/post/native-harness-tools/)
 - `2026-10-08` · [How to start with AI](https://www.nijho.lt/post/how-to-start-with-ai/)
-- `2026-10-02` · [Self-hosting AI does not save money, and I do it anyway](https://www.nijho.lt/post/self-hosting-ai-is-not-cheaper/)
 
 
-<sub>All 54 posts at <a href="https://www.nijho.lt/post/">nijho.lt/post</a> · Updated automatically from <a href="https://www.nijho.lt/post/index.xml">RSS</a>.</sub>
+<sub>All 55 posts at <a href="https://www.nijho.lt/post/">nijho.lt/post</a> · Updated automatically from <a href="https://www.nijho.lt/post/index.xml">RSS</a>.</sub>
 
 ---
 
-<sub>Last updated 2026-12-31 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
+<sub>Last updated 2027-01-01 · Generated automatically by <a href="./update-readme.ipynb">update-readme.ipynb</a> via <a href=".github/workflows/run-notebook.yml">GitHub Actions</a>.</sub>
